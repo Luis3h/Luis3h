@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hola, soy Luis 👋 (<code>@Luis3h</code>)</h1>
   <p><strong>Desarrollador de Software & Automatización Multimedia | Colombia 🇨🇴</strong></p>
-  <p>Construyendo bots inteligentes, herramientas multimedia y aplicaciones de escritorio desde cero.</p>
+  <p>Construyendo herramientas multimedia y aplicaciones de escritorio desde cero.</p>
 </div>
 
 ---
